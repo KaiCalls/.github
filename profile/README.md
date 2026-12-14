@@ -1,52 +1,28 @@
-# KaiCalls — Your Business Number, With an Agent Built In
+<div align="center">
 
-**AI answers your business phone 24/7.** Kai answers, qualifies leads, books appointments, and briefs your team — so you never miss a call again.
+<a href="https://www.kaicalls.com?utm_source=github&utm_medium=org_profile">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="org-hero-dark.png">
+    <img src="org-hero-light.png" alt="KaiCalls. Kai makes and answers calls. A phone line with a secretary built in, for businesses and for AI agents." width="100%">
+  </picture>
+</a>
 
----
+</div>
 
-## What Kai Does
+**For businesses:** your phones ring first. When nobody picks up, or after hours, Kai answers as your business, takes the details and texts you what the caller wanted.
 
-- Answers every call in under 2 seconds, around the clock
-- Qualifies leads and captures caller intent automatically
-- Books appointments directly into your calendar
-- Texts you a summary the moment a call ends
-- Integrates with your CRM, calendar, and existing tools
+**For AI agents:** hand Kai a business's number and a question. Kai places the call, works the phone menu, asks, and your agent gets the answer back in writing.
 
----
+### Start here
 
-## Who It's For
+| Repo | What it is |
+|---|---|
+| **[kaicalls-mcp](https://github.com/KaiCalls/kaicalls-mcp)** | The hosted MCP server. Give Claude, ChatGPT, Cursor, Gemini CLI or Hermes a phone in one minute. |
+| **[call-trust-kit](https://github.com/KaiCalls/call-trust-kit)** | Consent, disclosure, quiet-hours and opt-out rules for any AI phone agent. Pure functions, JSON Schemas, a CLI. |
+| **[n8n-nodes-kaicalls](https://github.com/KaiCalls/n8n-nodes-kaicalls)** | KaiCalls nodes for n8n workflows. |
 
-Kai is built for businesses that can't afford to miss a call — law firms, home services, medical & dental, property management, event rentals, and more.
+<div align="center">
 
----
+[kaicalls.com](https://www.kaicalls.com?utm_source=github&utm_medium=org_profile) · [For AI agents](https://www.kaicalls.com/ai-agents?utm_source=github&utm_medium=org_profile) · [YouTube](https://www.youtube.com/@kaicalls) · [LinkedIn](https://www.linkedin.com/company/kaicalls/)
 
-## Pricing
-
-| Plan | Price | Calls/mo |
-|------|-------|----------|
-| Solo | $69/mo | ~150 |
-| Pro | $199/mo | ~600 |
-| Custom | Contact us | High-volume |
-
-Every plan includes every feature — no gated add-ons.
-
----
-
-## Get Started
-
-[Launch Your AI Agent](https://www.kaicalls.com) — Or call to onboard: **1 (417) 386-2898**
-
-7-day free trial · No contracts · Cancel anytime
-
----
-
-## Connect With Us
-
-[![Website](https://img.shields.io/badge/Website-kaicalls.com-blue?style=flat-square)](https://www.kaicalls.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-KaiCalls-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/company/kaicalls/)
-[![YouTube](https://img.shields.io/badge/YouTube-KaiCalls-FF0000?style=flat-square&logo=youtube)](https://www.youtube.com/@kaicalls)
-[![TikTok](https://img.shields.io/badge/TikTok-%40kaicalls-000000?style=flat-square&logo=tiktok)](https://www.tiktok.com/@kaicalls)
-
----
-
-*Built by Meet Kai LLC · kaicalls.com · 2024–2026*
+</div>
